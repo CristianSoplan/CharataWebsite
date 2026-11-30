@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Cristian Soplan. Desarrollo web, Node.js, Next.js, Angular, testing QA y marketing digital.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Cristian Soplan | Desarrollador Web</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <nav class="container navbar" aria-label="Navegación principal">
+    <a class="logo" href="#inicio">Cristian<span>.S</span></a>
+
+    <button class="menu-toggle" type="button"
+      aria-label="Abrir menú" aria-expanded="false">
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+
+    <div class="nav-links">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#herramientas">Herramientas</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#formacion">Cursos y certificados</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <!-- PRESENTACIÓN -->
+  <section class="container hero" id="inicio">
+    <div class="hero-content">
+      <p class="eyebrow">Portfolio profesional · Charata, Chaco</p>
+
+      <h1>Hola, soy Cristian <span>Soplan.</span></h1>
+
+      <h2 class="hero-role">Fullstack Developer (Node.js + Next.js)</h2>
+
+      <p class="lead">
+        Desarrollador web freelance con formación en programación y testing QA.
+        Creo sitios web modernos, responsivos y enfocados en las necesidades
+        de cada negocio. También me interesan la calidad del software y
+        el marketing digital.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#proyectos">
+          <i class="fa-solid fa-code"></i>
+          Ver proyectos
+        </a>
+
+        <!-- REEMPLAZAR POR TU NÚMERO REAL -->
+        <a class="btn btn-whatsapp"
+          href="https://wa.me/5493731558595?text=Hola%20Cristian%2C%20vi%20tu%20portfolio%20y%20quiero%20hacerte%20una%20consulta."
+          target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-whatsapp"></i>
+          Contactarme por WhatsApp
+        </a>
+
+        <!-- REEMPLAZAR TUUSUARIO POR TU USUARIO REAL DE THREADS -->
+        <a class="btn btn-outline"
+          href="https://www.threads.net/@TUUSUARIO"
+          target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-threads"></i>
+          Seguir en Threads
+        </a>
+      </div>
+    </div>
+
+    <aside class="code-card" aria-label="Resumen de habilidades">
+      <div class="terminal-dots">
+        <span></span><span></span><span></span>
+      </div>
+
+      <p class="code-line"><span class="code-keyword">const</span> developer = {</p>
+      <p class="code-line indent">nombre: <span class="code-string">"Cristian Soplan"</span>,</p>
+      <p class="code-line indent">enfoque: <span class="code-string">"Web + QA"</span>,</p>
+      <p class="code-line indent">tecnologias: [</p>
+      <p class="code-line indent2"><span class="code-string">"HTML"</span>, <span class="code-string">"CSS"</span>,</p>
+      <p class="code-line indent2"><span class="code-string">"JavaScript"</span>, <span class="code-string">"TypeScript"</span>,</p>
+      <p class="code-line indent2"><span class="code-string">"Angular"</span>, <span class="code-string">"Node.js"</span></p>
+      <p class="code-line indent">],</p>
+      <p class="code-line indent">actitud: <span class="code-string">"Aprendizaje continuo"</span></p>
+      <p class="code-line">};</p>
+      <p class="code-comment">// Listo para nuevos desafíos</p>
+    </aside>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section class="section" id="sobre-mi">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Sobre mí</p>
+        <h2>Tecnología, aprendizaje y soluciones prácticas.</h2>
+        <p>
+          Mi recorrido en desarrollo web comenzó en 2021 con Plan Argentina
+          Programa. Desde entonces amplié mis conocimientos en programación,
+          testing avanzado, herramientas de desarrollo y marketing digital.
+        </p>
+      </div>
+
+      <div class="two-column-grid">
+        <article class="info-card">
+          <h3><i class="fa-solid fa-laptop-code"></i> Desarrollo web</h3>
+          <p>
+            Diseño y construyo sitios web con foco en la usabilidad,
+            el diseño responsive y una estructura clara. Trabajo con
+            tecnologías frontend y herramientas backend, mientras continúo
+            fortaleciendo mis conocimientos en Node.js y Next.js.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <h3><i class="fa-solid fa-bug"></i> Testing y calidad</h3>
+          <p>
+            Mi formación en testing avanzado me ayuda a identificar errores,
+            documentar incidencias y pensar en la calidad del software
+            desde la experiencia del usuario.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HERRAMIENTAS -->
+  <section class="section section-alt" id="herramientas">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Stack tecnológico</p>
+        <h2>Herramientas y tecnologías.</h2>
+        <p>
+          Tecnologías y plataformas con las que me formé o trabajé en proyectos.
+          Mi nivel de experiencia puede variar según la herramienta.
+        </p>
+      </div>
+
+      <div class="tools-grid">
+        <article class="tool-card">
+          <h3><i class="fa-solid fa-code"></i> Frontend</h3>
+          <div class="chips">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+            <span>TypeScript</span><span>Angular</span>
+            <span>Next.js · en formación</span>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <h3><i class="fa-solid fa-server"></i> Backend y bases de datos</h3>
+          <div class="chips">
+            <span>Node.js</span><span>PHP</span><span>MySQL</span>
+            <span>Firebase</span><span>XAMPP</span>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <h3><i class="fa-solid fa-vial"></i> Testing y QA</h3>
+          <div class="chips">
+            <span>Testing avanzado</span><span>Postman</span>
+            <span>MantisBT</span><span>Pruebas de software</span>
+            <span>Seguimiento de bugs</span>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <h3><i class="fa-solid fa-screwdriver-wrench"></i> Desarrollo y colaboración</h3>
+          <div class="chips">
+            <span>Visual Studio Code</span><span>Git</span>
+            <span>GitHub</span><span>Docker</span>
+            <span>Herramientas de IA</span>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <h3><i class="fa-solid fa-chart-line"></i> Marketing y analítica</h3>
+          <div class="chips">
+            <span>Google Analytics 4</span><span>Google Ads</span>
+            <span>SEO básico</span><span>Marketing digital</span>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <h3><i class="fa-solid fa-people-group"></i> Habilidades profesionales</h3>
+          <div class="chips">
+            <span>Gestión del tiempo</span><span>Comunicación</span>
+            <span>Aprendizaje continuo</span>
+            <span>Resolución de problemas</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS: 8 TARJETAS -->
+  <section class="section" id="proyectos">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Portfolio de trabajos</p>
+        <h2>Proyectos y soluciones web.</h2>
+        <p>
+          Una selección de proyectos realizados, ideas en desarrollo
+          y soluciones para negocios.
+        </p>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-icon"><i class="fa-solid fa-building"></i></div>
+          <h3>Complejos-Hospedajes</h3>
+          <p>
+            Sitio de presentación para un complejo, diseñado para comunicar
+            sus servicios y facilitar consultas.
+          </p>
+          <a href="https://cristiansoplan.github.io/Complejo--Hospedajes//"
+             target="_blank" rel="noopener noreferrer">
+            Comprar Web <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon"><i class="fa-solid fa-utensils"></i></div>
+          <h3>La Buena Pasta</h3>
+          <p>
+            Propuesta web para un emprendimiento de pastas caseras,
+            con información comercial y accesos de contacto.
+          </p>
+          <!-- CAMBIAR POR LA URL PÚBLICA DEL PROYECTO -->
+          <a href="https://cristiansoplan.github.io/LaBuenaPasta/">
+            Comprar Web <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon"><i class="fa-solid fa-mug-hot"></i></div>
+          <h3>Pizzeria-QR</h3>
+          <p>
+            Proyecto web gastronómico enfocado en presentar la marca
+            y facilitar la experiencia de los visitantes.
+          </p>
+          <a href="https://cristiansoplan.github.io/PizzeriaQR/"
+             target="_blank" rel="noopener noreferrer">
+            Comprar Web <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
+          <h3>Sistema Inventarios <span class="project-status">En desarrollo</span></h3>
+          <p>
+            Sistema de inventario para stock y control: productos,
+            entradas, salidas y control de stock entre sucursales.
+          </p>
+          <a href="#contacto">
+            Comprar Web <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon"><i class="fa-solid fa-music"></i></div>
+          <h3>Servicios Y Eventos</h3>
+          <p>
+            Sitio para una empresa de sonido e iluminación, con presentación
+            de servicios para eventos, fiestas y alquiler de equipos.
+          </p>
+          <a href="https://cristiansoplan.github.io/MaxiSOPLAN/"
+             target="_blank" rel="noopener noreferrer">
+            Comprar Web <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon"><i class="fa-solid fa-hammer"></i></div>
+          <h3>Construcciones</h3>
+          <p>
+            Propuesta de sitio web adaptable para presentar servicios,
+            trabajos y datos de contacto de una empresa constructora.
+          </p>
+          <a href="https://cristiansoplan.github.io/Empresa-Constructora/">
+            Comprar Web <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon"><i class="fa-solid fa-recycle"></i></div>
+          <h3>Eco Vasos Argentina <span class="project-status">Concepto</span></h3>
+          <p>
+            Idea de tienda online para vasos artesanales elaborados
+            a partir de botellas de vidrio recicladas.
+          </p>
+          <a href="https://cristiansoplan.github.io/EcoVasosCharata/">
+            Comprar Web <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+          <h3>Invitaciones Digitales <span class="project-status">Concepto</span></h3>
+          <p>
+            Concepto de invitaciones para eventos con confirmación de invitados
+            y opciones para compartir fotografías mediante códigos QR.
+          </p>
+          <a href="https://cristiansoplan.github.io/INVITACIONES-DIGITALES/">
+            Comprar Web <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </article>
+
+<article class="project-card">
+  <div class="project-icon">
+    <i class="fa-solid fa-code"></i>
+  </div>
+
+  <h3>Carpinteria de aluminio charata</h3>
+
+  <p>
+Puertas de aluminio.
+Ventanas con vidrio y mosquiteros.
+Mamparas para baño.
+Frentes comerciales.
+Trabajos a medida.
+Instalación y colocación.
+  </p>
+
+  <a href="https://cristiansoplan.github.io/Aluminios/"
+     target="_blank"
+     rel="noopener noreferrer">
+    Comprar Web
+    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+  </a>
+</article>
+
+      </div>
+
+      <p class="small-note">
+        ¿Tu negocio todavía no tiene página web?
+En Charata Website's te la hacemos a medida: moderna, rápida y lista para que tus clientes te encuentren.
+      </p>
+    </div>
+  </section>
+
+  <!-- CURSOS Y CERTIFICADOS -->
+  <section class="section section-alt" id="formacion">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Formación profesional</p>
+        <h2>Cursos y certificados.</h2>
+        <p>
+          Formación en programación, testing y competencias profesionales.
+          Podés abrir cada certificado desde los siguientes botones.
+        </p>
+      </div>
+
+      <div class="education-list">
+
+        <article class="education-item">
+          <div class="education-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <div class="education-content">
+            <h3>Testing Avanzado — UTN</h3>
+            <p>Formación orientada a pruebas de software y control de calidad.</p>
+            <a class="certificate-link"
+               href="certificados/testing-avanzado-utn.pdf"
+               target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-award"></i> Ver Certificado
+            </a>
+          </div>
+        </article>
+
+        <article class="education-item">
+          <div class="education-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="education-content">
+            <h3>Argentina Programa — #SéProgramar</h3>
+            <p>Fundamentos de programación en el marco de Argentina Programa.</p>
+            <a class="certificate-link"
+               href="certificados/argentina-programa-seprogramar.pdf"
+               target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-award"></i> Ver certificado
+            </a>
+          </div>
+        </article>
+
+        <article class="education-item">
+          <div class="education-icon"><i class="fa-solid fa-code"></i></div>
+          <div class="education-content">
+            <h3>Introducción a la programación</h3>
+            <p>Argentina Programa 4.0 — pensamiento computacional.</p>
+            <a class="certificate-link"
+               href="certificados/introduccion-programacion.pdf"
+               target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-award"></i> Ver certificado
+            </a>
+          </div>
+        </article>
+
+        <article class="education-item">
+          <div class="education-icon"><i class="fa-solid fa-brain"></i></div>
+          <div class="education-content">
+            <h3>Informatorio — Chaco</h3>
+            <p>Formación vinculada al desarrollo de capacidades tecnológicas.</p>
+            <a class="certificate-link"
+               href="certificados/informatorio-chaco.pdf"
+               target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-award"></i> Ver certificado
+            </a>
+          </div>
+        </article>
+
+        <article class="education-item">
+          <div class="education-icon"><i class="fa-solid fa-people-arrows"></i></div>
+          <div class="education-content">
+            <h3>Gestión del tiempo y habilidades profesionales</h3>
+            <p>Competencias de organización, comunicación y trabajo profesional.</p>
+            <a class="certificate-link"
+               href="certificados/gestion-tiempo-habilidades.pdf"
+               target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-book-open"></i> Ver curso o certificado
+            </a>
+          </div>
+        </article>
+
+        <article class="education-item">
+          <div class="education-icon"><i class="fa-solid fa-chart-line"></i></div>
+          <div class="education-content">
+            <h3>Google Analytics 4 y Google Ads</h3>
+            <p>Recursos de analítica web y publicidad digital.</p>
+            <a class="certificate-link"
+               href="https://skillshop.withgoogle.com/"
+               target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              Ver cursos en Google Skillshop
+            </a>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="small-note">
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section" id="contacto">
+    <div class="container">
+      <div class="contact-box">
+        <div>
+          <p class="eyebrow">Contacto</p>
+          <h2>¿Hablamos de tu próximo proyecto?</h2>
+          <p>
+            Estoy abierto a oportunidades laborales, colaboraciones y proyectos
+            freelance de desarrollo web y testing QA.
+          </p>
+        </div>
+
+        <a class="btn btn-whatsapp btn-large"
+           href="https://wa.me/5493731558595?text=Hola%20Cristian%2C%20vi%20tu%20portfolio%20y%20quiero%20hacerte%20una%20consulta."
+           target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-whatsapp"></i>
+          Escribime por WhatsApp
+        </a>
+      </div>
+
+      <p class="small-note">
+        
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-content">
+    <p>© <span id="current-year"></span> Cristian Soplan · Desarrollador Web Fullstack jr.</p>
+
+    <div class="social-links">
+      <a href="https://www.threads.net/@TUUSUARIO"
+         target="_blank" rel="noopener noreferrer" aria-label="Threads">
+        <i class="fa-brands fa-threads"></i>
+      </a>
+
+      <a href="https://cristiansoplan.github.io/Portfolio.web/"
+         target="_blank" rel="noopener noreferrer" aria-label="Portfolio">
+        <i class="fa-solid fa-globe"></i>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
